@@ -1,4 +1,3 @@
-# Memo
 ## src/python/competition/ipymario.py がやってること
 - Agent と Task (MarioTask) を渡して Experiment (EpisodicExperiment) を生成
 - Experiment は Task が終了判定されるまで _oneInteraction を繰り返し呼び出す
